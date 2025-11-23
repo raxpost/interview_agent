@@ -1,0 +1,6 @@
+node_modules/
+*.webm
+*.mp3
+*.wav
+captured_audio.*
+package-lock.json

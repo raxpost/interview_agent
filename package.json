@@ -1,0 +1,16 @@
+{
+  "name": "playwright-audio-capture",
+  "version": "1.0.0",
+  "description": "Playwright app to capture audio from web pages",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "install-browsers": "playwright install chromium"
+  },
+  "dependencies": {
+    "@playwright/test": "^1.40.0",
+    "playwright": "^1.40.0"
+  },
+  "devDependencies": {}
+}
